@@ -1,0 +1,67 @@
+# ---------------------------------------------
+# Dependencies
+# ---------------------------------------------
+/vendor
+/node_modules
+
+# ---------------------------------------------
+# Environment & secrets (never commit these)
+# ---------------------------------------------
+.env
+.env.backup
+.env.production
+.env.*.local
+auth.json
+/storage/*.key
+
+# ---------------------------------------------
+# Build output
+# ---------------------------------------------
+/public/build
+/public/hot
+/public/storage
+
+# ---------------------------------------------
+# Laravel runtime files (logs, cache, sessions, compiled views)
+# ---------------------------------------------
+/storage/pail
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep
+/storage/framework/testing
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+/storage/app/private
+/storage/app/invoices
+/bootstrap/cache/*.php
+
+# ---------------------------------------------
+# Testing & tooling
+# ---------------------------------------------
+.phpunit.result.cache
+/.phpunit.cache
+/coverage
+.phpactor.json
+Homestead.json
+Homestead.yaml
+*.log
+npm-debug.log
+yarn-error.log
+
+# ---------------------------------------------
+# IDE / OS
+# ---------------------------------------------
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+/.claude
+.DS_Store
+Thumbs.db
+desktop.ini

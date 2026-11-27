@@ -1,0 +1,32 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('reviews', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('business_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('booking_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('customer_id')->constrained('users')->cascadeOnDelete();
+            $table->unsignedTinyInteger('rating'); // 1..5
+            $table->text('body')->nullable();
+            $table->text('reply')->nullable();
+            $table->boolean('is_approved')->default(true);
+            $table->boolean('is_flagged')->default(false);
+            $table->timestamps();
+
+            $table->index(['business_id', 'is_approved']);
+            $table->unique('booking_id'); // one review per booking
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('reviews');
+    }
+};

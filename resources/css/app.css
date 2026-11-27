@@ -1,0 +1,9 @@
+/* Optional compiled stylesheet. The zero-build default uses the Tailwind CDN
+   configured inline in resources/views/partials/head.blade.php.
+   If you switch to the Vite pipeline, wire Tailwind here. */
+:root {
+  --bh-ink: #0E1420;
+  --bh-paper: #F5F4F0;
+  --bh-brand: #10B5A5;
+  --bh-accent: #FF8A3D;
+}

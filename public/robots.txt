@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /business/
+Disallow: /admin/
+Disallow: /staff/
+Disallow: /dashboard
+Allow: /
+Sitemap: /sitemap.xml

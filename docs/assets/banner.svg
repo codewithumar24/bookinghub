@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="BookingHub — multi-tenant booking and appointment SaaS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14121c"/>
+      <stop offset="1" stop-color="#2b2743"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b74ff"/>
+      <stop offset="1" stop-color="#3a1fb0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#5b3df5" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#5b3df5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glow)"/>
+
+  <!-- logo mark -->
+  <g transform="translate(80,100)">
+    <rect width="120" height="120" rx="28" fill="url(#g)"/>
+    <rect x="38" y="18" width="8" height="18" rx="4" fill="#fffefb"/>
+    <rect x="74" y="18" width="8" height="18" rx="4" fill="#fffefb"/>
+    <rect x="24" y="28" width="72" height="68" rx="14" fill="#fffefb"/>
+    <rect x="24" y="28" width="72" height="18" rx="14" fill="#14121c"/>
+    <rect x="24" y="38" width="72" height="8" fill="#14121c"/>
+    <path d="M43 70l11 11 23-24" fill="none" stroke="#5b3df5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="92" cy="92" r="12" fill="#ff6b4a" stroke="#fffefb" stroke-width="4"/>
+  </g>
+
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="236" y="168" font-size="68" font-weight="700" fill="#f6f4ef">Booking<tspan fill="#8b74ff">Hub</tspan><tspan fill="#ff6b4a">.</tspan></text>
+    <text x="238" y="212" font-size="24" fill="#c9c4dc">Multi-tenant booking &amp; appointment SaaS for local businesses</text>
+  </g>
+
+  <!-- slot chips -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="20" font-weight="700">
+    <rect x="930" y="96" width="120" height="44" rx="12" fill="#1b1830" stroke="#403b52"/>
+    <text x="960" y="125" fill="#c9c4dc">09:00</text>
+    <rect x="1066" y="96" width="120" height="44" rx="12" fill="#5b3df5"/>
+    <text x="1096" y="125" fill="#fffefb">09:30</text>
+    <rect x="930" y="156" width="120" height="44" rx="12" fill="#1b1830" stroke="#403b52"/>
+    <text x="960" y="185" fill="#6b6580" text-decoration="line-through">10:00</text>
+    <rect x="1066" y="156" width="120" height="44" rx="12" fill="#1b1830" stroke="#403b52"/>
+    <text x="1096" y="185" fill="#c9c4dc">10:30</text>
+    <rect x="930" y="216" width="256" height="44" rx="12" fill="#ff6b4a"/>
+    <text x="978" y="245" fill="#14121c">Booking confirmed ✓</text>
+  </g>
+</svg>

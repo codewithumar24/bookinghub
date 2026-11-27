@@ -1,0 +1,19 @@
+{
+    "private": true,
+    "type": "module",
+    "comment": "OPTIONAL production asset pipeline. The app runs with ZERO build using CDN scripts (see resources/views/partials/head.blade.php). Use this only if you want to self-host/bundle JS (Echo/Reverb, Alpine) instead of the CDN. See README > Optional: compiled assets.",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "axios": "^1.7.9",
+        "laravel-vite-plugin": "^1.2.0",
+        "vite": "^6.0.0"
+    },
+    "dependencies": {
+        "alpinejs": "^3.14.8",
+        "laravel-echo": "^1.19.0",
+        "pusher-js": "^8.4.0"
+    }
+}
